@@ -9,9 +9,8 @@
 - [Geoguessr/MMA tools](https://github.com/Szczurox/MMA-Plugins)
    
 ### I worked previously on:   
-- Next.js/React.js websites   
+- Next.js websites   
 - Data analysis projects   
-- [Chat app in Next.js with Firebase backend](https://github.com/Szczurox/Faicamp)   
 - [Win32 Graphics Engine](https://github.com/Szczurox/GraphicsEngine)   
 - [OpenGL 3D graphics and physics engine](https://github.com/Szczurox/OpenGL-3D-Engine)
 - [CMD RPG game](https://github.com/Szczurox/ConsoleRPG)  
