@@ -10,12 +10,12 @@
 - University projects 
    
 ### I've previously worked on:   
-- Numerous web apps   
+- Web apps   
 - Data analysis projects   
 - [Win32 Graphics Engine](https://github.com/Szczurox/GraphicsEngine)   
 - [OpenGL 3D graphics and physics engine](https://github.com/Szczurox/OpenGL-3D-Engine)
 - [CMD RPG game](https://github.com/Szczurox/ConsoleRPG)  
-- Video games, desktop apps, mobile apps, CLI tools, Discord bots and more    
+- Video games, desktop and mobile apps, CLI tools, Discord bots and more    
 
 ### Languages
 <div align="left">
