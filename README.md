@@ -54,14 +54,14 @@
 	<img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/mongodb/mongodb-original.svg" height="40" alt="MongoDB" title="MongoDB" />
 	<img width="8" />
 	<img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/duckdb/duckdb-original.svg" height="40" alt="DuckDB" title="DuckDB" />
-   <img width="8" />
-   <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/redis/redis-original.svg" height="40" alt="Redis" title="Redis" />
-	<img width="8" />
+    <img width="8" />
 	<img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/cloudflare/cloudflare-original.svg" height="40" alt="Cloudflare" title="Cloudflare" />
 	<img width="8" />
 	<img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/googlecloud/googlecloud-original.svg" height="40" alt="Google Cloud" title="Google Cloud" />
 	<img width="8" />
 	<img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/firebase/firebase-original.svg" height="40" alt="Firebase" title="Firebase" />
+	<img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/redis/redis-original.svg" height="40" alt="Redis" title="Redis" />
+	<img width="8" />
 </div>
 
 ### Tools
