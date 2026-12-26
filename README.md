@@ -6,8 +6,9 @@
    
 ### I am currently working on:     
 - A full stack social media platform   
-- [Geoguessr/MMA tools](https://github.com/Szczurox/MMA-Plugins)   
-- University projects   
+- [Geoguessr/MMA tools](https://github.com/Szczurox/MMA-Plugins)
+- Advisory tool for farmers, combining multiple satellite, weather and soil data sources
+- University projects
    
 ### I've previously worked on:   
 - Web apps
