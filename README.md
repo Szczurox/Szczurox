@@ -9,7 +9,7 @@
 - A full stack social media platform   
 - [Geoguessr/MMA tools](https://github.com/Szczurox/MMA-Plugins)   
    
-I've worked previously on:   
+### I've worked previously on:   
 - Numerous web apps   
 - Data analysis projects   
 - [Win32 Graphics Engine](https://github.com/Szczurox/GraphicsEngine)   
