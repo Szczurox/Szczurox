@@ -6,7 +6,7 @@
    
 ### I am currently working on:   
 - University projects   
-- A full stack community web app   
+- A full stack social media platform   
 - [Geoguessr/MMA tools](https://github.com/Szczurox/MMA-Plugins)   
    
 ### I've worked previously on:   
