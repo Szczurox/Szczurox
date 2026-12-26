@@ -15,6 +15,6 @@
 - [Win32 Graphics Engine](https://github.com/Szczurox/GraphicsEngine)   
 - [OpenGL 3D graphics and physics engine](https://github.com/Szczurox/OpenGL-3D-Engine)
 - [CMD RPG game](https://github.com/Szczurox/ConsoleRPG)  
-- Discord bots (discord.py, serenity, discord.js)    
+- Discord bots    
 - Video games (Unity, GameMaker Studio 2, Godot)   
 - Some smaller projects   
