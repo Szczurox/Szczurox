@@ -1,23 +1,21 @@
 # Hello World! I am Szczurox   
 
-📫 Discord: szczurox
+📫 Discord: `szczurox` 
    
 <img align="left" alt="Codewars" width="26px" src="https://docs.codewars.com/logo.svg" style="padding-right:0px;" /> [Codewars](https://www.codewars.com/users/Szczurox)    
    
-### I am currently working on:   
-- University projects   
+### I am currently working on:     
 - A full stack social media platform   
-- [Geoguessr/MMA tools](https://github.com/Szczurox/MMA-Plugins)   
+- [Geoguessr/MMA tools](https://github.com/Szczurox/MMA-Plugins)
+- University projects 
    
-### I've worked previously on:   
+### I've previously worked on:   
 - Numerous web apps   
 - Data analysis projects   
 - [Win32 Graphics Engine](https://github.com/Szczurox/GraphicsEngine)   
 - [OpenGL 3D graphics and physics engine](https://github.com/Szczurox/OpenGL-3D-Engine)
 - [CMD RPG game](https://github.com/Szczurox/ConsoleRPG)  
-- Discord bots    
-- Video games (Unity, GameMaker Studio 2, Godot)   
-- Some smaller projects   
+- Video games, Discord bots, plugins and more    
 
 ### Languages
 <div align="left">
