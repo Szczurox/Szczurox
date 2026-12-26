@@ -9,7 +9,7 @@
 - A full stack community web app   
 - [Geoguessr/MMA tools](https://github.com/Szczurox/MMA-Plugins)   
    
-### I worked previously on:   
+### I've worked previously on:   
 - Next.js websites   
 - Data analysis projects   
 - [Win32 Graphics Engine](https://github.com/Szczurox/GraphicsEngine)   
