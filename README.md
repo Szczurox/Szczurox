@@ -5,8 +5,9 @@
 <img align="left" alt="Codewars" width="26px" src="https://docs.codewars.com/logo.svg" style="padding-right:0px;" /> [Codewars](https://www.codewars.com/users/Szczurox)    
    
 ### I am currently working on:   
-- University projects
-- [Geoguessr/MMA tools](https://github.com/Szczurox/MMA-Plugins)
+- University projects   
+- A full stack community web app   
+- [Geoguessr/MMA tools](https://github.com/Szczurox/MMA-Plugins)   
    
 ### I worked previously on:   
 - Next.js websites   
