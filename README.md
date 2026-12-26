@@ -6,12 +6,12 @@
    
 ### I am currently working on:     
 - A full stack social media platform   
-- [Geoguessr/MMA tools](https://github.com/Szczurox/MMA-Plugins)
-- University projects 
+- [Geoguessr/MMA tools](https://github.com/Szczurox/MMA-Plugins)   
+- University projects   
    
 ### I've previously worked on:   
+- Web apps
 - Data analysis and monitoring tools
-- Web apps   
 - [Win32 Graphics Engine](https://github.com/Szczurox/GraphicsEngine)   
 - [OpenGL 3D graphics and physics engine](https://github.com/Szczurox/OpenGL-3D-Engine)
 - [CMD RPG game](https://github.com/Szczurox/ConsoleRPG)  
