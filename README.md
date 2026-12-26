@@ -10,7 +10,7 @@
 - University projects 
    
 ### I've previously worked on:   
-- Data analysis and monitoring tools combining satellite, geospatial and market data
+- Data analysis and monitoring tools
 - Web apps   
 - [Win32 Graphics Engine](https://github.com/Szczurox/GraphicsEngine)   
 - [OpenGL 3D graphics and physics engine](https://github.com/Szczurox/OpenGL-3D-Engine)
