@@ -60,6 +60,7 @@
 	<img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/googlecloud/googlecloud-original.svg" height="40" alt="Google Cloud" title="Google Cloud" />
 	<img width="8" />
 	<img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/firebase/firebase-original.svg" height="40" alt="Firebase" title="Firebase" />
+	<img width="8" />
 	<img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/redis/redis-original.svg" height="40" alt="Redis" title="Redis" />
 	<img width="8" />
 </div>
