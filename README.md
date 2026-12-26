@@ -28,6 +28,8 @@
 	<img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/cplusplus/cplusplus-original.svg" height="40" alt="C++" title="C++" />
 	<img width="8" />
 	<img src="https://cdn.simpleicons.org/rust/DEA584" height="40" alt="Rust" title="Rust" />
+	<img width="8" />
+	<img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/java/java-original.svg" height="40" alt="Java" title="Java" />
 </div>
 
 ### Web
