@@ -7,7 +7,7 @@
 ### I am currently working on:     
 - A full stack social media platform   
 - [Geoguessr/MMA tools](https://github.com/Szczurox/MMA-Plugins)
-- An advisory tool for farmers combining multiple data sources
+- Geospatial decision-support platform   
 - University projects
    
 ### I've previously worked on:   
